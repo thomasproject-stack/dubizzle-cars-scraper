@@ -1,0 +1,21 @@
+[
+  {"input": "2023 Toyota Camry", "year": 2023},
+  {"input": "Toyota Land Cruiser 2019 GCC", "year": 2019},
+  {"input": "2018/2019 model Nissan Patrol", "year": 2018},
+  {"input": "Camry 2020 model year", "year": 2020},
+  {"input": "Brand new 2024 Lexus", "year": 2024},
+  {"input": "AED 45,000", "price": 45000},
+  {"input": "AED 120,500", "price": 120500},
+  {"input": "85000 AED", "price": 85000},
+  {"input": "Price: AED 32,000", "price": 32000},
+  {"input": "45K AED", "price": 45000},
+  {"input": "AED 1,250,000", "price": 1250000},
+  {"input": "28,000 km", "km": 28000},
+  {"input": "Mileage: 45000 KM", "km": 45000},
+  {"input": "0 km brand new", "km": 0},
+  {"input": "150,000+ km", "km": 150000},
+  {"input": "67k km", "km": 67000},
+  {"input": "٤٥٬٠٠٠ كم", "km": 45000},
+  {"input": "٨٥٬٠٠٠ درهم", "price": 85000},
+  {"input": "سنة ٢٠٢٠", "year": 2020}
+]
